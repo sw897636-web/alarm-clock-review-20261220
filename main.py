@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-REVIEW = "Bought it for the amber glow and snooze-button hug; at 6:30 it shrieks like I owe it rent — five stars, would be evicted again."
+REVIEW = "Five stars: lovely amber glow, yet I wake at 6:29 in dread to silence the 6:30 beep before it starts — it didn't wake me, it trained me."
 
 assert len(REVIEW) <= 140, f"review is {len(REVIEW)} characters, over the 140 limit"
 
